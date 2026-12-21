@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "App developer"
+  },
+  "description": "Personal Linear GraphQL Bridge with an optional notebook skill.",
+  "name": "linear-graphql-bridge",
+  "version": "1.1.0",
+  "keywords": [
+    "Linear",
+    "Notebook",
+    "大本本",
+    "日記"
+  ],
+  "extensions": {
+    "com.openai": {
+      "apps": "./.app.json",
+      "interface": {
+        "capabilities": [],
+        "category": "Other",
+        "defaultPrompt": null,
+        "developerName": "App developer",
+        "displayName": "Linear GraphQL Bridge",
+        "longDescription": "Personal Linear GraphQL Bridge with an optional notebook skill.",
+        "shortDescription": "Personal Linear GraphQL Bridge with an optional notebook skill.",
+        "websiteURL": "https://YOUR-SITE.example"
+      }
+    }
+  }
+}

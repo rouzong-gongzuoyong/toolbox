@@ -1,0 +1,7 @@
+{
+  "apps": {
+    "YOUR_APP_NAME": {
+      "id": "YOUR_GENERATED_APP_ID"
+    }
+  }
+}

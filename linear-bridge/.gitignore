@@ -1,0 +1,8 @@
+dist/
+node_modules/
+site.tar.gz
+.openai/hosting.json
+.env
+.env.*
+*.pem
+*.key

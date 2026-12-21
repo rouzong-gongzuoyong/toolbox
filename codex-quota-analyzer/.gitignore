@@ -1,0 +1,9 @@
+node_modules/
+output/
+output-*/
+extracted.json
+*.csv
+matched-pairs.json
+analysis.json
+labels.json
+.env

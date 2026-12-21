@@ -1,0 +1,16 @@
+{
+  "name": "linear-graphql-bridge",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bash scripts/build-worker.sh",
+    "validate": "node scripts/validate-artifact.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "graphql": "16.11.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
